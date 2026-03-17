@@ -1,0 +1,152 @@
+/* ========================= */
+/* VARIÁVEIS GLOBAIS */
+/* ========================= */
+:root {
+    --cor-fundo: #4a4a4a;       /* cinza queimado */
+    --cor-preto: #000000;
+    --cor-branco: #ffffff;
+    --cor-card: #5a5a5a;
+}
+
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corpo do site */
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--cor-fundo);
+    color: var(--cor-branco);
+}
+
+/* ========================= */
+/* CABEÇALHO */
+/* ========================= */
+header {
+    text-align: center;
+    padding: 20px;
+    background-color: var(--cor-preto);
+}
+
+header h1 {
+    color: var(--cor-branco);
+    letter-spacing: 2px;
+}
+
+/* ========================= */
+/* BANNER */
+/* ========================= */
+.banner {
+    position: relative;
+    height: 250px;
+    overflow: hidden;
+}
+
+.slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: none;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.slide h2 {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background: rgba(0,0,0,0.7);
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.slide.active {
+    display: block;
+}
+
+/* ========================= */
+/* CARDS */
+/* ========================= */
+.cards {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 30px;
+    gap: 20px;
+}
+
+.card {
+    background-color: var(--cor-card);
+    padding: 15px;
+    border-radius: 8px;
+    width: 22%;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+/* Responsividade */
+@media (max-width: 900px) {
+    .card {
+        width: 45%;
+    }
+}
+
+@media (max-width: 600px) {
+    .card {
+        width: 100%;
+    }
+}
+
+/* ========================= */
+/* TABELA */
+/* ========================= */
+.tabela-section {
+    padding: 30px;
+    text-align: center;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+th, td {
+    border: 1px solid var(--cor-branco);
+    padding: 10px;
+}
+
+th {
+    background-color: var(--cor-preto);
+}
+
+/* Link externo */
+.link-instagram {
+    color: var(--cor-branco);
+    text-decoration: underline;
+}
+
+/* ========================= */
+/* RODAPÉ */
+/* ========================= */
+footer {
+    background-color: var(--cor-preto);
+    text-align: center;
+    padding: 15px;
+}
